@@ -1,0 +1,325 @@
+{
+  "labels": {
+    "def:auxiliaryproduct": [
+      "1",
+      "1",
+      "section*.6"
+    ],
+    "def:branchparameter": [
+      "2",
+      "4",
+      "section*.23"
+    ],
+    "def:branchroot": [
+      "2",
+      "4",
+      "section*.22"
+    ],
+    "def:chosenlevels": [
+      "5",
+      "9",
+      "section*.34"
+    ],
+    "def:cover": [
+      "2",
+      "3",
+      "section*.14"
+    ],
+    "def:degreeproducts": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "def:differential": [
+      "3",
+      "5",
+      "section*.24"
+    ],
+    "def:differentialorder": [
+      "3",
+      "5",
+      "section*.25"
+    ],
+    "def:elimination": [
+      "2",
+      "3",
+      "section*.13"
+    ],
+    "def:equality": [
+      "5",
+      "8",
+      "section*.32"
+    ],
+    "def:exampledegree": [
+      "5.2",
+      "9",
+      "section*.35"
+    ],
+    "def:excess": [
+      "1",
+      "2",
+      "section*.8"
+    ],
+    "def:factorcoordinates": [
+      "4",
+      "6",
+      "section*.28"
+    ],
+    "def:factors": [
+      "4",
+      "6",
+      "section*.27"
+    ],
+    "def:firstfactor": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "def:horder": [
+      "2",
+      "4",
+      "section*.18"
+    ],
+    "def:laurentcoefficients": [
+      "3",
+      "5",
+      "section*.26"
+    ],
+    "def:levelmap": [
+      "1",
+      "2",
+      "section*.7"
+    ],
+    "def:levelroot": [
+      "5",
+      "8",
+      "section*.33"
+    ],
+    "def:localcoordinates": [
+      "4",
+      "7",
+      "section*.30"
+    ],
+    "def:localdegreeabbreviation": [
+      "4",
+      "7",
+      "section*.31"
+    ],
+    "def:localdegrees": [
+      "4",
+      "6",
+      "section*.29"
+    ],
+    "def:localparameter": [
+      "2",
+      "4",
+      "section*.19"
+    ],
+    "def:localroot": [
+      "2",
+      "4",
+      "section*.20"
+    ],
+    "def:order": [
+      "1",
+      "2",
+      "section*.10"
+    ],
+    "def:orders": [
+      "2",
+      "4",
+      "section*.17"
+    ],
+    "def:poleorder": [
+      "2",
+      "3",
+      "section*.15"
+    ],
+    "def:polynomials": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:products": [
+      "1",
+      "1",
+      "section*.5"
+    ],
+    "def:ramification": [
+      "1",
+      "2",
+      "section*.11"
+    ],
+    "def:ramificationsums": [
+      "1",
+      "2",
+      "section*.12"
+    ],
+    "def:reducedexponents": [
+      "2",
+      "4",
+      "section*.21"
+    ],
+    "def:remainingfactors": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "def:sets": [
+      "2",
+      "3",
+      "section*.16"
+    ],
+    "def:splitparameter": [
+      "5.4",
+      "9",
+      "section*.36"
+    ],
+    "def:target": [
+      "1",
+      "2",
+      "section*.9"
+    ],
+    "sec:branches": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:differential": [
+      "3",
+      "5",
+      "section.3"
+    ],
+    "sec:examples": [
+      "5",
+      "8",
+      "section.5"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:level": [
+      "4",
+      "6",
+      "section.4"
+    ]
+  },
+  "pdf": "9d7a02cd41199512118abe424be8a5091b80093edc0322a14b41a062015ba1f9",
+  "review": {
+    "items": {
+      "70:J_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:J_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:J_m": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:O": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:R_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 16
+      },
+      "70:U^s": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 17
+      },
+      "70:V^s": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 18
+      },
+      "70:Z_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:Z_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:Z_m": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:\\operatorname{lcm}": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:a_i": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 10
+      },
+      "70:b_i": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 39
+      },
+      "70:d": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:e": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:i": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 32
+      },
+      "70:n": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:r^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 41
+      },
+      "70:r_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 38
+      },
+      "70:x": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:x^s": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:z^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 3
+      },
+      "70:z^3": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 3
+      },
+      "70:z^N": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 3
+      },
+      "70:z^{-\\ell}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 36
+      },
+      "70:z^{w_Q}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 21
+      }
+    },
+    "source": "31859abd1d7de0b385983b9472fe843b4f7e95ff7b0c5472aa46323cec97900f"
+  },
+  "source": "31859abd1d7de0b385983b9472fe843b4f7e95ff7b0c5472aa46323cec97900f",
+  "version": "1.0"
+}

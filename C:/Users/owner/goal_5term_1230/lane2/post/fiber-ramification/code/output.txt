@@ -1,0 +1,10 @@
+exit 0
+--- stdout
+cases 3615
+structural_equality 1110
+degree_equality 60
+shared_level_losses 2700
+missed_level_losses 2505
+PASS: exact normalized branch enumeration
+
+--- stderr

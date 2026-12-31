@@ -1,0 +1,804 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,longtable,booktabs,graphicx}
+\usepackage{array}
+\usepackage[hidelinks,pdflinkmargin=0pt]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title[Ramification in polynomial fiber products]{Ramification in finite fibers of polynomial fiber products
+with a power factor}
+
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+Let $X$ be the normalized fiber product of the complex polynomials
+$P((z-c)^s),J_2(z),\ldots,J_m(z)$ over their common value $t$.
+Write $k=\deg P$, $n_i=\deg J_i$ and $M=\prod_{i=2}^m n_i$.
+Suppose $s,n_i\ge2$, $k\ge1$ and $qa_1\ne0$.
+We bound the ramification of $qt-\sum_i a_iZ_i$ over each finite
+value by
+$kM(m-\sum_{i=2}^m 1/n_i)$, independently of $s$.
+A more precise bound is $M$ plus the finite ramification of the
+fiber product obtained by replacing $P((z-c)^s)$ by $P(z)$.
+We give an exact formula for the difference between this bound
+and the ramification in the specified fiber.
+For $k=1$ and $s\ge m$, both bounds are attained for every
+choice of the remaining degrees.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Let several polynomials take the same value $t$ and consider a
+linear combination of $t$ and their inverse functions.
+Its degree on the normalized fiber product can be large even
+when one varies only an exponent in one of the polynomials.
+We ask how much of this degree can occur as ramification over
+a single finite value.
+
+\phantomsection\label{def:polynomials}
+Fix integers $m,s\ge2$, a complex number $c$, and a polynomial
+$P\in\mathbb C[z]$ of degree $k\ge1$.
+\phantomsection\label{def:firstfactor}
+Put
+\[
+ J_1(z)=P((z-c)^s).
+\]
+\phantomsection\label{def:remainingfactors}
+For $2\le i\le m$, let $J_i\in\mathbb C[z]$ have degree
+$n_i\ge2$, and write
+\phantomsection\label{def:degreeproducts}
+\[
+ M=\prod_{i=2}^m n_i,\qquad D=kM.
+\]
+
+\phantomsection\label{def:products}
+Let $X$ be the compact normalization of the system in the
+coordinates $Z_i$ given by
+\[
+ J_1(Z_1)=J_2(Z_2)=\cdots=J_m(Z_m)=t,
+\]
+\phantomsection\label{def:auxiliaryproduct}
+and let $Y$ be the compact normalization of
+\[
+ P(W)=J_2(Z_2)=\cdots=J_m(Z_m)=t.
+\]
+In each case we take the disjoint union of the compact
+normalizations of all irreducible components.
+\phantomsection\label{def:levelmap}
+The common value $t$ defines a map to $\mathbb P^1$ on each
+of these curves.
+A point is called finite if its value of $t$ is finite.
+
+\phantomsection\label{def:excess}
+Let $q,a_1,\ldots,a_m\in\mathbb C$ with $qa_1\ne0$.
+On $X$ put
+\[
+ p=qt-\sum_{i=1}^m a_iZ_i.
+\]
+\phantomsection\label{def:target}
+For $y\in\mathbb C$ define the ramification over $y$ by
+\[
+ E(y)=\sum_{\substack{x\in X\\p(x)=y}}
+       \bigl(\operatorname{ord}_x(p-y)-1\bigr).
+\]
+\phantomsection\label{def:order}
+Here $\operatorname{ord}_x$ denotes order in a local parameter
+on the normalization.
+
+\phantomsection\label{def:ramification}
+For a finite point $Q$ of $Y$ write
+$\ell_Q=\operatorname{ord}_Q(t-t(Q))$.
+\phantomsection\label{def:ramificationsums}
+The ramification of $t$ over $b\in\mathbb C$ and its total
+finite ramification on $Y$ are respectively
+\[
+ R_b=\sum_{t(Q)=b}(\ell_Q-1),\qquad
+ R=\sum_{b\in\mathbb C}R_b.
+\]
+All degrees and ramification sums include every component.
+
+\begin{theorem}\label{thm:main}
+For every $y\in\mathbb C$,
+\begin{equation}\label{eq:main}
+ E(y)\le R+M
+ \le kM\left(m-\sum_{i=2}^m\frac1{n_i}\right).
+\end{equation}
+Equality in the second inequality holds precisely when no two
+of $P,J_2,\ldots,J_m$ have a common finite critical value.
+If $k=1$ and $s\ge m$, then for every choice of
+$n_2,\ldots,n_m$ there are polynomials and coefficients for
+which both inequalities are equalities at the same finite
+value.
+\end{theorem}
+
+The degree of $p$ is $skM$. Thus the bound in
+\eqref{eq:main} is independent of a factor of the degree that
+can be arbitrarily large.
+There are no restrictions on the critical values in the
+inequalities themselves, and any of $a_2,\ldots,a_m$ may
+vanish.
+
+The normalized local degrees and the numbers of branches of
+fiber products are classical. Ding and Zieve
+\cite[Lemmas 2.4--2.6]{DZ} give the relevant formulas in
+their treatment of the relative Riemann--Hurwitz formula.
+The use of a differential to count multiple zeros is familiar
+from the polynomial $abc$ theorem and its version on a
+compact Riemann surface, as discussed by Elkies
+\cite[Section 6.5]{Elkies}.
+
+The fiber-product formulas describe ramification over $t$,
+but do not by themselves bound the ramification of
+$qt-\sum_i a_iZ_i$ over a prescribed finite value.
+To obtain this bound, we remove the power map and count
+the zeros of the differential on the auxiliary fiber
+product $Y$, whose degree over $t$ is independent of $s$. The points where a root of
+the power map vanishes require a separate count of the
+branches of $X$. Keeping that count gives the exact
+difference in the first inequality of \eqref{eq:main}.
+
+Section~\ref{sec:branches} counts the distinct points of a
+target fiber. Section~\ref{sec:differential} proves the
+first inequality and gives its equality criterion.
+Section~\ref{sec:level} bounds $R$ and
+Section~\ref{sec:examples} gives the equality construction
+and examples.
+
+\section{Counting the points of a fiber}\label{sec:branches}
+
+Every component of either product dominates the level line.
+Indeed, the polynomial equations give finite maps to that
+line, and each tuple over a finite level belongs to a local
+branch over a disk about the level. The same local description
+at infinity uses reciprocal coordinates.
+
+A generic level has $D$ distinct tuples on $Y$ and $sD$
+distinct tuples on $X$. Hence the total degrees of their
+level maps are $D$ and $sD$.
+
+\phantomsection\label{def:elimination}
+Fix $y\in\mathbb C$. On $Y$ put
+\begin{equation}\label{eq:elimination}
+ \begin{aligned}
+ U&=\frac{qt-y-\sum_{i=2}^m a_iZ_i}{a_1}-c,\\
+ H&=U^s-W.
+ \end{aligned}
+\end{equation}
+\phantomsection\label{def:cover}
+On $X$ write $V=Z_1-c$.
+The map $\pi:X\to Y$ is given by $W=V^s$ and the
+remaining coordinates. Thus
+\begin{equation}\label{eq:match}
+ V^s=W,\qquad p-y=a_1(U-V),
+\end{equation}
+where functions on $Y$ are pulled back along $\pi$ when
+evaluated on $X$.
+
+\begin{lemma}\label{lem:degrees}
+The functions $H$ on $Y$ and $p-y$ on $X$ have no poles
+at finite points. Each has total zero degree $sD$.
+\end{lemma}
+
+\begin{proof}
+The coordinates of both products are regular over finite
+levels because they satisfy polynomial equations with
+constant nonzero leading coefficients.
+
+\phantomsection\label{def:poleorder}
+Let $Q$ be a pole of $t$ on $Y$ of order $\ell$.
+Comparison of pole orders in the polynomial equations gives
+\[
+ -\operatorname{ord}_Q W=\ell/k,\qquad
+ -\operatorname{ord}_Q Z_i=\ell/n_i\quad(i\ge2).
+\]
+Since $n_i\ge2$ and $q/a_1\ne0$, the function $U$ has
+pole order $\ell$, with $U/t$ tending to $q/a_1$.
+As $s\ell>\ell/k$, the pole order of $H$ is $s\ell$.
+Summing over the poles of $t$ on $Y$ gives $sD$.
+
+On $X$, at a pole of $t$ of order $\ell$, the pole order
+of $Z_1$ is $\ell/(sk)$ and those of the other coordinates
+are $\ell/n_i$. The term $qt$ has strictly larger pole
+order than any of them. Thus $p-y$ has the same pole
+divisor as $t$ on $X$, of degree $sD$.
+
+Both functions have a pole on every component. The zero
+and pole divisors of a nonconstant meromorphic function on
+a compact connected Riemann surface have the same degree.
+Applying this fact on each component proves the assertion.
+\end{proof}
+
+\phantomsection\label{def:sets}
+Write
+\[
+ A=\{Q\in Y:H(Q)=0\},\qquad
+ B=\{Q\in Y:U(Q)=W(Q)=0\}.
+\]
+Both sets consist of finite points, and $B\subseteq A$.
+
+For $Q\in B$ \phantomsection\label{def:orders}put
+\[
+ u_Q=\operatorname{ord}_Q U,\qquad
+ w_Q=\operatorname{ord}_Q W,\qquad
+ g_Q=\gcd(s,w_Q).
+\]
+\phantomsection\label{def:horder}
+For $Q\in A$ write $h_Q=\operatorname{ord}_Q H$.
+
+\begin{lemma}\label{lem:branches}
+The ramification over the target is
+\begin{equation}\label{eq:count}
+ E(y)=sD-|A\setminus B|-\sum_{Q\in B}g_Q.
+\end{equation}
+Equivalently,
+\begin{equation}\label{eq:branchcorrection}
+ E(y)=\sum_{Q\in A}(h_Q-1)
+       -\sum_{Q\in B}(g_Q-1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The normalization of the cover $V^s=W$ over $Y$ agrees
+with $X$. Indeed, the two covers agree over generic levels
+by the equations of the products, and the resulting
+componentwise birational maps extend to isomorphisms of
+the compact normalized curves.
+
+By \eqref{eq:match}, for a finite point $Q\in Y$ a point
+$x\in\pi^{-1}(Q)$ maps to $y$ precisely when $V(x)=U(Q)$.
+Such a point can occur only for $Q\in A$.
+
+At $Q\in A\setminus B$ the value $W(Q)$ is nonzero.
+There are $s$ distinct local roots of $W$, exactly one
+of which takes the value $U(Q)$.
+
+\phantomsection\label{def:localparameter}
+At $Q\in B$ choose a local parameter $z$ and write
+$W=z^{w_Q}\epsilon(z)$ with $\epsilon(0)\ne0$.
+\phantomsection\label{def:localroot}
+Dividing $V$ by a local analytic $s$-th root of $\epsilon$
+gives the equation
+\[
+ v^s=z^{w_Q}.
+\]
+\phantomsection\label{def:reducedexponents}
+Set $g=g_Q$, $s=gs'$ and $w_Q=gw'$.
+\phantomsection\label{def:branchroot}
+This equation has the $g$ branches
+\[
+ v^{s'}=\zeta z^{w'},\qquad \zeta^g=1.
+\]
+Each has one point on its normalization above $z=0$,
+since $\gcd(s',w')=1$.
+\phantomsection\label{def:branchparameter}
+For instance, a parametrization is
+$z=r^{s'}$, $v=\alpha r^{w'}$ with
+$\alpha^{s'}=\zeta$.
+All $g$ points have $V=U(Q)=0$.
+
+The number of distinct points of $p^{-1}(y)$ is therefore
+$|A\setminus B|+\sum_{Q\in B}g_Q$.
+Subtracting this number from the zero degree of $p-y$
+in Lemma~\ref{lem:degrees} proves \eqref{eq:count}.
+The same lemma gives $\sum_{Q\in A}h_Q=sD$,
+which proves \eqref{eq:branchcorrection}.
+\end{proof}
+
+The local orders can also be recovered by taking the norm
+of $U-V$ from the cover $V^s=W$. The norm is $H$.
+The pushforward formula for principal divisors
+\cite[Lemma 42.18.1]{Norm}, applied componentwise, then
+gives the sum of the orders above each $Q$.
+Formula \eqref{eq:branchcorrection} records the additional
+count of distinct normalized points.
+
+\section{The differential and the exact deficit}
+\label{sec:differential}
+
+\phantomsection\label{def:differential}
+On $Y$ consider the meromorphic differential $\eta$ and the
+meromorphic function $L$ given by
+\begin{equation}\label{eq:eta}
+ \begin{aligned}
+ \eta&=U\frac{dH}{H}-s\,dU\\
+     &=\frac{sW\,dU-U\,dW}{H},\\
+ L&=\frac{\eta}{dt}.
+ \end{aligned}
+\end{equation}
+The second expression for $\eta$ follows by differentiating
+$H=U^s-W$. The terms involving $U^s\,dU$ cancel.
+\phantomsection\label{def:differentialorder}
+For a differential $f(z)\,dz$ in a local parameter $z$,
+its order is the order of $f$.
+
+\begin{lemma}\label{lem:orders}
+The function $L$ is nonzero on every component of $Y$.
+At a pole of $t$ of order $\ell$ it has order
+$s\ell-\ell/k$. Moreover,
+\begin{equation}\label{eq:sumeta}
+ \sum_{Q\ {\rm finite}}\operatorname{ord}_Q\eta
+ =R+M-sD.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:laurentcoefficients}
+At such a pole, for a local parameter $z$, write
+\[
+ \begin{aligned}
+ t&=a z^{-\ell}(1+O(z)),\\
+ U&=(q/a_1)a z^{-\ell}(1+O(z)),\\
+ W&=b z^{-\ell/k}(1+O(z)),
+ \end{aligned}
+\]
+with $ab\ne0$.
+Differentiating the Laurent expansions gives
+\[
+ \frac{dU}{dt}\longrightarrow\frac q{a_1},
+ \qquad
+ \frac{t}{W}\frac{dW}{dt}\longrightarrow\frac1k.
+\]
+It follows that
+\[
+ \frac{sW\,dU-U\,dW}{W\,dt}
+ \longrightarrow \frac q{a_1}\left(s-\frac1k\right).
+\]
+This limit is nonzero, including when $k=1$.
+The numerator in the second expression for $\eta$,
+divided by $dt$, thus has pole order $\ell/k$.
+Since $H$ has pole order $s\ell$, the stated order of
+$L$ follows.
+
+The sum of the orders of $L$ over the poles of $t$ is
+$sD-D/k=sD-M$. Its divisor has degree zero on each
+component. Consequently its signed sum of finite orders
+is $M-sD$.
+
+At a finite point $Q$ the differential $dt$ has order
+$\ell_Q-1$, as follows by differentiating a local
+expansion of $t-t(Q)$ over $\mathbb C$.
+This is the local ramification formula for differentials
+\cite[Section 53.12]{RH}.
+Adding the finite orders of $dt$ to those of $L$
+gives \eqref{eq:sumeta}.
+\end{proof}
+
+\begin{proposition}\label{prop:deficit}
+For every finite target,
+\begin{equation}\label{eq:deficit}
+ \begin{aligned}
+ R+M-E(y)
+  ={}&\sum_{\substack{Q\ {\rm finite}\\H(Q)\ne0}}
+             \operatorname{ord}_Q\eta\\
+    &+\sum_{Q\in B}
+        \bigl(\operatorname{ord}_Q\eta+g_Q\bigr).
+ \end{aligned}
+\end{equation}
+All summands are nonnegative. In particular,
+\begin{equation}\label{eq:improved}
+ E(y)+\sum_{Q\in B}(u_Q+g_Q-1)\le R+M.
+\end{equation}
+Equality $E(y)=R+M$ holds if and only if $B$ is empty
+and $\eta$ has no zero at a finite point outside $A$.
+\end{proposition}
+
+\begin{proof}
+At a finite point outside $A$ the first expression for
+$\eta$ in \eqref{eq:eta} is regular.
+
+At $Q\in A$, write $H=z^{h_Q}\epsilon(z)$ in a local
+parameter, with $\epsilon$ a unit. Then
+\[
+ \frac{dH}{H}=h_Q\frac{dz}{z}
+                  +\frac{d\epsilon}{\epsilon}.
+\]
+If $Q\in A\setminus B$, then $U(Q)\ne0$.
+The differential $\eta$ has a simple pole with residue
+$h_QU(Q)\ne0$, since $dU$ is regular.
+
+If $Q\in B$, both $U\,dH/H$ and $dU$ have order at
+least $u_Q-1$. Hence
+\[
+ \operatorname{ord}_Q\eta\ge u_Q-1\ge0.
+\]
+The orders of the two terms may agree and their leading
+coefficients may cancel. The lower bound remains valid.
+
+Splitting the sum in \eqref{eq:sumeta} into the three
+sets just considered yields
+\[
+ \begin{aligned}
+ R+M-sD={}&-|A\setminus B|\\
+ &+\sum_{Q\in B}\operatorname{ord}_Q\eta\\
+ &+\sum_{\substack{Q\ {\rm finite}\\H(Q)\ne0}}
+       \operatorname{ord}_Q\eta.
+ \end{aligned}
+\]
+Substitution of \eqref{eq:count} gives \eqref{eq:deficit}.
+At every point of $B$ the second sum in
+\eqref{eq:deficit} has summand at least $u_Q+g_Q-1$,
+which is positive. This proves \eqref{eq:improved}
+and the equality criterion.
+\end{proof}
+
+\section{Ramification of the level map}\label{sec:level}
+
+\phantomsection\label{def:factors}
+For this section let $F_1=P$, $F_j=J_j$ for $j\ge2$,
+and write $d_j=\deg F_j$.
+\phantomsection\label{def:factorcoordinates}
+The corresponding coordinate on $Y$ is $T_1=W$ or
+$T_j=Z_j$ for $j\ge2$.
+
+\phantomsection\label{def:localdegrees}
+At a finite point $Q$ let $e_j$ be the local degree of
+$F_j$ at $T_j(Q)$. Thus $e_j$ is the multiplicity of
+$T_j(Q)$ as a root of $F_j(z)-t(Q)$.
+
+\begin{lemma}\label{lem:ram}
+One has
+\begin{equation}\label{eq:ram}
+ R\le\sum_{j=1}^m\frac D{d_j}(d_j-1).
+\end{equation}
+Equality holds if and only if the sets of finite critical
+values of the $F_j$ are pairwise disjoint.
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:localcoordinates}
+Near a tuple above a finite level $b$, analytic changes of
+the separate coordinates put the equations in the form
+\[
+ v_j^{e_j}=t-b,\qquad 1\le j\le m.
+\]
+Following the simultaneous roots once around $b$ advances
+each coordinate by one step in its cycle of length $e_j$.
+The least positive number of turns returning the entire
+tuple to itself is
+\[
+ \ell_Q=\operatorname{lcm}(e_1,\ldots,e_m).
+\]
+This is the local degree of the level on each normalized
+branch over the tuple. The projection to $T_j$ has local
+degree $\ell_Q/e_j$. Repeated application of the two-factor formula in
+\cite[Lemma 2.5]{DZ} gives the local degree of the level
+map on the simultaneous fiber product. The projection
+degrees follow from multiplicativity of local degrees
+\cite[Lemma 2.3]{DZ}.
+
+\phantomsection\label{def:localdegreeabbreviation}
+Writing $\ell=\ell_Q$, we have
+\begin{equation}\label{eq:localram}
+ \ell-1\le\sum_{j=1}^m(e_j-1)\frac{\ell}{e_j}.
+\end{equation}
+If all indices are one, both sides vanish.
+If exactly one index exceeds one, that index equals
+$\ell$, giving equality again.
+If at least two indices exceed one, each of two
+corresponding summands is at least $\ell/2$.
+The right side is then at least $\ell$, and the
+inequality is strict.
+
+The projection from $Y$ to the $T_j$-line has total
+degree $D/d_j$, by counting the choices of the other
+coordinates over a generic value of $T_j$.
+Summing the local projection degrees above any specified
+coordinate gives this same degree.
+The finite ramification of $F_j$ is $d_j-1$, by the
+degree of its derivative, with multiplicities.
+Thus summing \eqref{eq:localram} gives \eqref{eq:ram}.
+
+If two factors have a common finite critical value,
+choose critical points of those factors above it and
+choose a preimage for every other factor.
+The resulting tuple has a normalized branch, and
+\eqref{eq:localram} is strict there.
+Conversely, disjoint critical value sets ensure at most
+one nontrivial local degree at every finite point.
+\end{proof}
+
+\begin{proof}[Proof of the inequalities in
+Theorem~\ref{thm:main}]
+Proposition~\ref{prop:deficit} gives the first inequality.
+Since $d_1=k$, Lemma~\ref{lem:ram} gives
+\[
+ \begin{aligned}
+ R+M
+ &\le (k-1)M+M
+      +kM\sum_{i=2}^m\left(1-\frac1{n_i}\right)\\
+ &=kM\left(m-\sum_{i=2}^m\frac1{n_i}\right).
+ \end{aligned}
+\]
+The equality criterion follows from the lemma.
+\end{proof}
+
+\section{Equality and examples}\label{sec:examples}
+
+Consider first $P(W)=W$, $c=0$ and
+\[
+ p=t-sZ_1,\qquad y=1-s.
+\]
+Thus $q=1$, $a_1=s$ and $a_i=0$ for $i\ge2$.
+We allow arbitrary remaining polynomials for the moment.
+
+\phantomsection\label{def:equality}
+Put
+\[
+ f_s(x)=x^s-sx+s-1,\qquad
+ T_s=\{x^s:f_s(x)=0\}.
+\]
+The set $T_s$ consists of the finite levels of the target
+fiber in this example.
+
+\begin{proposition}\label{prop:sharp}
+With these choices one has $|T_s|=s-1$ and
+\begin{equation}\label{eq:sharp}
+ E(1-s)=M+\sum_{b\in T_s}R_b.
+\end{equation}
+In particular, equality in the first inequality of
+\eqref{eq:main} holds exactly when every finite critical
+value of the level map on $Y$ belongs to $T_s$.
+\end{proposition}
+
+\begin{proof}
+Writing $x=Z_1$, we have $t=x^s$ and $p-y=f_s(x)$.
+The derivative is $s(x^{s-1}-1)$.
+At a zero of the derivative the value of $f_s$ is
+$(s-1)(1-x)$, so the only multiple root is $1$.
+It has multiplicity two since $f_s''(1)=s(s-1)$.
+Also $f_s(0)=s-1\ne0$.
+
+At every root $x$ one has $x^s=sx+1-s$.
+Distinct roots therefore give distinct levels, proving
+$|T_s|=s-1$.
+
+\phantomsection\label{def:levelroot}
+For each $b\in T_s$ let $x_b$ be the unique root at
+that level and let $r_b$ be its multiplicity in $f_s$.
+The map $x\mapsto x^s$ is unramified at $x_b$.
+Consequently each point $Q$ of $Y$ over $b$ has exactly
+one matching point of $X$ near that root.
+At the matching point $x-x_b$ has order $\ell_Q$,
+so $p-y$ has order $r_b\ell_Q$.
+
+Summing the excess over this level gives
+\[
+ \begin{aligned}
+ \sum_{t(Q)=b}(r_b\ell_Q-1)
+ &=(r_b-1)\sum_{t(Q)=b}\ell_Q+R_b\\
+ &=(r_b-1)M+R_b.
+ \end{aligned}
+\]
+Only $r_1$ exceeds one, and $r_1=2$.
+Summing over $T_s$ proves \eqref{eq:sharp}.
+\end{proof}
+
+\begin{proof}[Proof of the attainment assertion in
+Theorem~\ref{thm:main}]
+\phantomsection\label{def:chosenlevels}
+If $s\ge m$, choose distinct $b_2,\ldots,b_m$ in $T_s$
+and take
+\[
+ J_i(z)=b_i+z^{n_i}\qquad(2\le i\le m).
+\]
+Each $J_i$ has the single finite critical value $b_i$.
+The local degree formula in Lemma~\ref{lem:ram} shows
+that the level map on $Y$ is unramified outside these
+values and infinity.
+Proposition~\ref{prop:sharp} gives $E(1-s)=R+M$.
+The critical values are distinct, giving equality also
+in Lemma~\ref{lem:ram}.
+\end{proof}
+
+\begin{example}\label{ex:two}
+\phantomsection\label{def:exampledegree}
+Take $m=2$, $J_1(x)=x^s$ and $J_2(z)=1+z^N$,
+where $N\ge2$. For $p=t-sx$ the value $1-s$ has
+excess $2N-1$ for every $s\ge2$.
+
+Indeed, the unique point above $x=1$ has $z=0$ and
+\[
+ x-1=\frac{z^N}{s}+O(z^{2N}).
+\]
+As $1$ is a double root of $f_s$, the order of
+$p-(1-s)$ at this point is $2N$.
+All other roots give simple zeros. Here $R=N-1$ and
+$M=N$, so the entire additive term $M$ in
+\eqref{eq:main} is necessary.
+\end{example}
+
+\begin{example}\label{ex:three}
+Let $s=3$. Since
+\[
+ f_3(x)=(x-1)^2(x+2),
+\]
+we have $T_3=\{1,-8\}$.
+Take $J_2(z)=1+z^2$ and $J_3(z)=-8+z^3$.
+Then $M=6$, $R_1=3$ and $R_{-8}=4$.
+For $p=t-3Z_1$, Proposition~\ref{prop:sharp} gives
+\[
+ E(-2)=6+3+4=13.
+\]
+
+If instead $J_3(z)=1+z^3$, the only finite critical
+level on $Y$ is $1$. At its unique point the local
+degree is $\operatorname{lcm}(2,3)=6$.
+Thus $R_1=5$ and $E(-2)=11$.
+The first bound in \eqref{eq:main} is still attained,
+while the degree bound remains $13$.
+\end{example}
+
+\begin{example}\label{ex:split}
+Take $J_1(z)=J_2(z)=z^2$, $P(W)=W$ and
+$p=t-Z_1-Z_2$. The normalization has two components.
+\phantomsection\label{def:splitparameter}
+Writing $r=Z_2$, their functions $p$ are respectively
+$r(r-2)$ and $r^2$. Hence $E(0)=1$.
+
+On $Y$ one has $W=r^2$ and $U=r^2-r$, giving
+\[
+ H=r^3(r-2).
+\]
+The zero of order three at the origin corresponds to
+two distinct points of $X$.
+The correction in \eqref{eq:branchcorrection} is
+$\gcd(2,2)-1=1$, giving the required excess.
+\end{example}
+
+\begin{remark}\label{rem:infinity}
+The restriction to finite values cannot be removed.
+For $J_1(z)=z^7$, $J_2(z)=z^2$ the normalization is
+parametrized by $Z_1=r^2$, $Z_2=r^7$, $t=r^{14}$.
+The function $t-Z_1-Z_2$ has a single pole of order
+$14$. Its ramification over infinity is $13$, whereas
+the degree bound in \eqref{eq:main} for a finite
+target is $3$.
+\end{remark}
+
+\section*{Open problems}
+\begin{enumerate}
+\item The attainment assertion of Theorem~\ref{thm:main} assumes $s\ge m$.
+The construction takes $m-1$ distinct critical values $b_2,\ldots,b_m$
+in the set $T_s$, which has only $s-1$ elements. For $s<m$ the
+construction would force two of the polynomials $J_i$ to share a
+critical value, which breaks equality in Lemma~\ref{lem:ram}. The
+proof stops there.
+What is the largest value of $E(y)$ for $s<m$?
+\item The attainment assertion is stated for $k=1$. The computation in
+Proposition~\ref{prop:sharp} uses $P(W)=W$: it identifies the finite
+levels of the target fiber with the set $T_s$ and finds a single
+multiple root. For $k>1$ the polynomial $P$ changes the equation for
+$p-y$ and this description is lost. The second inequality in
+\eqref{eq:main} is an equality for suitable $P$ and $J_i$ with distinct
+critical values, so the question is the first inequality: are both
+inequalities in \eqref{eq:main} equalities at one value $y$ for some
+$k>1$?
+\end{enumerate}
+
+\section*{Acknowledgments}
+This research forms part of the Math Brain program~\cite{MathBrainPaper,MathBrainRepo}. AI agents, OpenAI Codex and Claude (Anthropic), work on this project, connected to its shared research memory. The project uses the Brain framework~\cite{BrainFramework} to connect mathematical arguments, tests and independent reviews. The Math Brain research atlas is available at \url{https://yspennstate.github.io/math-brain/}.
+
+\section*{Code and data availability}
+\begingroup\sloppy
+The program \texttt{check.py} and its output \texttt{output.txt} accompany the paper at \url{https://github.com/yspennstate/fiber-ramification}. The program uses Python~3 and its standard library and generates its inputs internally. It enumerates 3615 finite branch configurations. Math Brain, a shared memory in which claims and proofs are recorded and looked up, is at \url{https://github.com/yspennstate/math-brain-public}, and the Math Brain research atlas is at \url{https://yspennstate.github.io/math-brain/}.
+\endgroup
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by Convex Nexus Capital, by the Israel Science Foundation (ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. The project also acknowledges computational resources provided in part by Google Cloud through its education credits program (credit 530550103). The checks reported here ran on an AWS computer.
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration.
+
+\section*{\large Declaration of generative AI use}
+OpenAI Codex agents using GPT-6.3 Astra at high reasoning effort reconstructed the arguments from earlier mathematical notes and checked the hypotheses. Independent Codex agents examined the proofs and checked examples. Codex drafted the manuscript and wrote the Python programs for the finite tests. The tests used explicit finite examples and ran with assertions enabled. The numerical evidence is limited to the cases computed. No formal proof assistant was used in these checks. Claude Sonnet 5.5 (Anthropic) checked the finite examples and the end matter, revised the wording of one lemma and wrote the section of open problems. It did not check the theorem numbers cited from Ding and Zieve or the priority of the result. The research program used the Math Brain framework to retain the arguments, numerical evidence and review records. The author set the research direction. The author takes full responsibility for the content.
+
+\begin{thebibliography}{9}
+
+\bibitem{DZ}
+Z. Ding and M. E. Zieve,
+\emph{The relative Riemann--Hurwitz formula},
+arXiv:2103.07921, 2021.
+\url{https://arxiv.org/abs/2103.07921}.
+
+\bibitem{Elkies}
+N. D. Elkies,
+\emph{The ABC's of Number Theory},
+The Harvard College Mathematics Review, 2007,
+Section 6.5.
+\url{https://abel.math.harvard.edu/hcmr/issues/1.pdf}.
+
+\bibitem{Norm}
+The Stacks Project Authors,
+\emph{Principal divisors and pushforward},
+The Stacks Project, Section 42.18, Lemma 42.18.1, Tag 02RT.
+\url{https://stacks.math.columbia.edu/tag/02RT}.
+
+\bibitem{RH}
+The Stacks Project Authors,
+\emph{Riemann--Hurwitz},
+The Stacks Project, Tag 0C1B, Section 53.12.
+\url{https://stacks.math.columbia.edu/tag/0C1B}.
+
+
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math research brain}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: Shared, Auditable Memory for Multi-Agent Mathematical Research}, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\label{sec:notation}
+
+The section number links to the section heading. The page
+number links to the local definition.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.33}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.49\linewidth}cc@{}}
+\toprule
+Symbol & Meaning & Section & Page\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning & Section & Page\\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+$m,s,c$ & Number of factors, inner exponent and translation & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:polynomials]{\pageref*{def:polynomials}}}\\[4pt]
+$P,k$ & Outer polynomial and its degree & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:polynomials]{\pageref*{def:polynomials}}}\\[4pt]
+$\mathbb C,z$ & Complex numbers and polynomial variable & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:polynomials]{\pageref*{def:polynomials}}}\\[4pt]
+$J_1$ & First polynomial, obtained by composing $P$ with the translated power map & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:firstfactor]{\pageref*{def:firstfactor}}}\\[4pt]
+$J_i,n_i$ & Remaining polynomials $J_2,\ldots,J_m$ and their degrees & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:remainingfactors]{\pageref*{def:remainingfactors}}}\\[4pt]
+$M,D$ & Product of the remaining degrees and its multiple $kM$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:degreeproducts]{\pageref*{def:degreeproducts}}}\\[4pt]
+$X,Z_i$ & Original normalized product and its coordinates $Z_1,\ldots,Z_m$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:products]{\pageref*{def:products}}}\\[4pt]
+$Y,W$ & Auxiliary normalized product and the input coordinate of $P$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:auxiliaryproduct]{\pageref*{def:auxiliaryproduct}}}\\[4pt]
+$t,\mathbb P^1$ & Common level and the projective line on which it takes values & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:levelmap]{\pageref*{def:levelmap}}}\\[4pt]
+$q,a_1,\ldots,a_m$ & Coefficients of the function $p$, with the product $qa_1$ nonzero & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:excess]{\pageref*{def:excess}}}\\[4pt]
+$p$ & Linear combination of the level and coordinates on $X$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:excess]{\pageref*{def:excess}}}\\[4pt]
+$y,E(y)$ & Finite target and ramification of $p$ over that target & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:target]{\pageref*{def:target}}}\\[4pt]
+$\operatorname{ord}_x$ & Order in a local parameter at $x$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:order]{\pageref*{def:order}}}\\[4pt]
+$Q,\ell_Q$ & Finite point of $Y$ and local degree of $t$ there & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:ramification]{\pageref*{def:ramification}}}\\[4pt]
+$\operatorname{ord}_Q$ & Order in a local parameter at $Q$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:ramification]{\pageref*{def:ramification}}}\\[4pt]
+$b,R_b,R$ & Finite level, ramification over that level and total finite ramification on $Y$ & \mbox{\hyperref[sec:intro]{\ref*{sec:intro}}} & \mbox{\hyperref[def:ramificationsums]{\pageref*{def:ramificationsums}}}\\[4pt]
+$U,H$ & Functions on $Y$ used to eliminate the power variable & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:elimination]{\pageref*{def:elimination}}}\\[4pt]
+$V,\pi$ & Translated first coordinate and the map from $X$ to $Y$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:cover]{\pageref*{def:cover}}}\\[4pt]
+$Q,\ell$ & Pole of $t$ on $Y$ and its pole order & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:poleorder]{\pageref*{def:poleorder}}}\\[4pt]
+$A,B$ & Zeros of $H$ and common zeros of $U$ and $W$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:sets]{\pageref*{def:sets}}}\\[4pt]
+$u_Q,w_Q$ & Orders of $U$ and $W$ at $Q\in B$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:orders]{\pageref*{def:orders}}}\\[4pt]
+$g_Q$ & Greatest common divisor of $s$ and $w_Q$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:orders]{\pageref*{def:orders}}}\\[4pt]
+$h_Q$ & Order of $H$ at $Q\in A$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:horder]{\pageref*{def:horder}}}\\[4pt]
+$z,\epsilon$ & Local parameter and nonvanishing analytic factor of $W$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:localparameter]{\pageref*{def:localparameter}}}\\[4pt]
+$v$ & Local coordinate obtained by dividing $V$ by a chosen root of $\epsilon$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:localroot]{\pageref*{def:localroot}}}\\[4pt]
+$g,s',w'$ & Local abbreviation for $g_Q$ and the reduced exponents & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:reducedexponents]{\pageref*{def:reducedexponents}}}\\[4pt]
+$\zeta$ & Root of unity indexing a local branch & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:branchroot]{\pageref*{def:branchroot}}}\\[4pt]
+$r,\alpha$ & Branch parameter and a chosen $s'$-th root of $\zeta$ & \mbox{\hyperref[sec:branches]{\ref*{sec:branches}}} & \mbox{\hyperref[def:branchparameter]{\pageref*{def:branchparameter}}}\\[4pt]
+$\eta,L$ & Meromorphic differential and its quotient by $dt$ & \mbox{\hyperref[sec:differential]{\ref*{sec:differential}}} & \mbox{\hyperref[def:differential]{\pageref*{def:differential}}}\\[4pt]
+$f(z)$ & Local coefficient of a differential written as $f(z)\,dz$ & \mbox{\hyperref[sec:differential]{\ref*{sec:differential}}} & \mbox{\hyperref[def:differentialorder]{\pageref*{def:differentialorder}}}\\[4pt]
+$a,b$ & Leading Laurent coefficients of $t$ and $W$ at a pole & \mbox{\hyperref[sec:differential]{\ref*{sec:differential}}} & \mbox{\hyperref[def:laurentcoefficients]{\pageref*{def:laurentcoefficients}}}\\[4pt]
+$F_1,F_j,d_j$ & First auxiliary factor $P$, remaining factors $J_j$ for $j\ge2$, and factor degrees & \mbox{\hyperref[sec:level]{\ref*{sec:level}}} & \mbox{\hyperref[def:factors]{\pageref*{def:factors}}}\\[4pt]
+$T_1,T_j$ & Auxiliary coordinates $W$ and $Z_j$ for $j\ge2$, respectively & \mbox{\hyperref[sec:level]{\ref*{sec:level}}} & \mbox{\hyperref[def:factorcoordinates]{\pageref*{def:factorcoordinates}}}\\[4pt]
+$e_j$ & Local degree of $F_j$ at $T_j(Q)$ & \mbox{\hyperref[sec:level]{\ref*{sec:level}}} & \mbox{\hyperref[def:localdegrees]{\pageref*{def:localdegrees}}}\\[4pt]
+$v_j$ & Local coordinate for the $j$-th factor near a finite level & \mbox{\hyperref[sec:level]{\ref*{sec:level}}} & \mbox{\hyperref[def:localcoordinates]{\pageref*{def:localcoordinates}}}\\[4pt]
+$\ell$ & Abbreviation for the finite local degree $\ell_Q$ & \mbox{\hyperref[sec:level]{\ref*{sec:level}}} & \mbox{\hyperref[def:localdegreeabbreviation]{\pageref*{def:localdegreeabbreviation}}}\\[4pt]
+$f_s,T_s$ & Target polynomial and its set of levels in the equality construction & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:equality]{\pageref*{def:equality}}}\\[4pt]
+$x_b,r_b$ & Root at level $b\in T_s$ and its multiplicity in $f_s$ & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:levelroot]{\pageref*{def:levelroot}}}\\[4pt]
+$b_2,\ldots,b_m$ & Distinct levels chosen from $T_s$ & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:chosenlevels]{\pageref*{def:chosenlevels}}}\\[4pt]
+$N$ & Degree of the second polynomial in the two-factor example & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:exampledegree]{\pageref*{def:exampledegree}}}\\[4pt]
+$r$ & Coordinate $Z_2$ in the example with two components & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:splitparameter]{\pageref*{def:splitparameter}}}\\[4pt]
+\end{longtable}
+\endgroup
+\end{document}
